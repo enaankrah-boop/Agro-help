@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-green: #2e6b3f;
+  --color-soil-brown: #8b5a2b;
+  --color-cream-bg: #fbf8f1;
+  --color-success: #2e6b3f;
+  --color-on-success: #ffffff;
+  --color-warning: #995b00;
+  --color-on-warning: #ffffff;
+
+  --color-light-primary: #2e6b3f;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #b0f2ba;
+  --color-light-on-primary-container: #00210b;
+  --color-light-secondary: #835425;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #ffeee2;
+  --color-light-on-secondary-container: #2e1500;
+  --color-light-tertiary: #743042;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-surface: #fbf8f1;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f3f0ea;
+  --color-light-surface-container: #e5e2db;
+  --color-light-on-surface: #1c1c18;
+  --color-light-on-surface-variant: #474742;
+  --color-light-outline: #787772;
+  --color-light-outline-variant: #c9c6c0;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+
+  --font-headline: "Atkinson Hyperlegible", sans-serif;
+  --font-title: "Atkinson Hyperlegible", sans-serif;
+  --font-body: "Andika", sans-serif;
+  --font-label: "Atkinson Hyperlegible", sans-serif;
+  --font-mono: "Fragment Mono", monospace;
+
+  --text-headline-lg: 34px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 18px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 27px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 16px;
+  --text-label-lg--line-height: 22px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-md: 14px;
+  --text-label-md--line-height: 20px;
+  --text-label-md--letter-spacing: 0.1px;
+  --text-label-md--font-weight: 700;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
