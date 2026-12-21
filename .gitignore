@@ -1,8 +1,46 @@
+# Dependencies and build output
 node_modules/
+.next/
+out/
 build/
-dist/
 coverage/
-.DS_Store
-*.log
-.env*
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: never commit these
+.env
+.env.*
 !.env.example
+*.pem
+*.key
+secrets/
+
+# Hosting tool folders
+.vercel/
+.netlify/
+
+# Database dumps and backups (may contain farmer data)
+*.dump
+*.backup
+backups/
+*.sqlite
+*.db
+
+# Trained model files (large, and keep private)
+*.gguf
+*.safetensors
+*lora*/
+agrohelp-gemma4*/
+outputs/
+
+# Real farmer data exports (keep out of Git)
+training/private/
+exports/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+npm-debug.log*
+*.log

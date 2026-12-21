@@ -1,6 +1,0 @@
-{
-  "name": "Agrohelp",
-  "description": "A voice-friendly farm advisor helping Ghanaian farmers choose crops, review practical costs and risks, track check-ins, and manage saved farm details.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-light-surface text-light-on-surface antialiased font-body;
+  }
+}
+
+@layer components {
+  /* Shared press + focus behaviour used on every tappable element in the Stitch designs */
+  .tap {
+    @apply transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary;
+  }
+  .card {
+    @apply rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md;
+  }
+  .btn-primary {
+    @apply tap w-full min-h-14 px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply tap w-full min-h-14 px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-lowest border-2 border-light-primary text-light-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm;
+  }
+  .choice {
+    @apply tap w-full min-h-14 px-gutter-md py-gutter-sm rounded-lg border-2 border-light-primary font-label text-label-lg flex items-center justify-between gap-gutter-sm text-left;
+  }
+  .choice-off {
+    @apply bg-light-surface-container-lowest text-light-on-surface;
+  }
+  .choice-on {
+    @apply bg-light-primary-container text-light-on-primary-container;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
